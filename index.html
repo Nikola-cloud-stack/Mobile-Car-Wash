@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="photos/washgo_logo.png">
+  <title>WashGo</title>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <span class="wash">Wash<span class="go">Go</span></span>
+  </div>
+
+  <nav class="navbar">
+    <a href="#services">Services</a>
+    <a href="#testimonials">Clients</a>
+    <a href="#contact">Contact</a>
+    <a href="#about">About Us</a>
+  </nav>
+
+  <div class="nav-actions">
+    <a href="#booking" class="button open-booking">Book Now</a>
+    <div class="lang-switch">
+      <a href="#">MK</a> | <a href="#">EN</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h2>Luxury Mobile Car Wash – Wherever You Are!</h2>
+    <a href="#booking" class="button open-booking">Book Now</a>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <div class="service-grid">
+    <div class="service"><h3>Exterior Wash</h3><p>From 500 MKD</p></div>
+    <div class="service"><h3>Interior Cleaning</h3><p>From 700 MKD</p></div>
+    <div class="service"><h3>Detailing</h3><p>From 1500 MKD</p></div>
+    <div class="service"><h3>Wax / Polishing</h3><p>From 1000 MKD</p></div>
+  </div>
+</section>
+
+<div id="bookingModel" class="model">
+  <div class="model-content">
+    <span class="close">&times;</span>
+    <h2>Book a Wash</h2>
+    <form id="bookingForm">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="text" name="phone" placeholder="Phone Number" required>
+      <input type="text" name="car" placeholder="Car Model" required>
+      <input type="text" name="location" placeholder="Location" required>
+      <select name="service" required>
+        <option value="">Select Service</option>
+        <option value="Exterior Wash">Exterior Wash</option>
+        <option value="Interior Cleaning">Interior Cleaning</option>
+        <option value="Detailing">Detailing</option>
+        <option value="Wax / Polishing">Wax / Polishing</option>
+      </select>
+      <button type="submit">Book</button>
+    </form>
+    <p id="formMessage"></p>
+  </div>
+</div>
+
+<section id="testimonials" class="testimonials">
+  <h2>What Clients Say</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial"><p>“My car shines like new – true luxury!”</p><span>- Martin</span></div>
+    <div class="testimonial"><p>“Professional, fast, and stylish. Highly recommend!”</p><span>- Ana</span></div>
+    <div class="testimonial"><p>“Best mobile car wash experience I've ever had.”</p><span>- Elena</span></div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>At <strong>WashGo</strong>, we bring luxury car wash services right to your doorstep. 
+     Our mission is to save you time while delivering the highest quality cleaning, 
+     using eco-friendly products and professional techniques.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Phone: <a href="tel:+38970123456">+389 70 123 456</a></p>
+  <p>Email: <a href="mailto:info@washgo.mk">info@washgo.mk</a></p>
+  <p>Follow us on social media for updates and promotions.</p>
+</section>
+
+<footer>
+  &copy; 2025 WashGo | Luxury Mobile Car Wash
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
